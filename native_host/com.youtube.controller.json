@@ -1,0 +1,7 @@
+{
+  "name": "com.youtube.controller",
+  "description": "YouTube Controller",
+  "path": "/home/igor/Рабочий стол/youtube_ferma_v3/native_host/native_host.py",
+  "type": "stdio",
+  "allowed_origins": ["chrome-extension://djphajlfkldanhdmhcjnlkcbcjjgcpic/"]
+}
